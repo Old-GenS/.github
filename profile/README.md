@@ -1,6 +1,8 @@
 # Old GenS
 
-Small, self-contained projects: agent tooling, browser games, a Web Audio music engine, and an essay pipeline. Mostly TypeScript, mostly runs in a browser or a throwaway VM.
+**Open-source tools for AI-assisted development, browser games and generative audio.**
+
+Every project here is small, focused and self-contained. Agents run in disposable microVMs, games and music run in a browser tab, and there's nothing to install that you can't throw away.
 
 ## 🤖 Agent tooling
 
