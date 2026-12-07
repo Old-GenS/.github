@@ -1,8 +1,6 @@
 # Old GenS
 
-**Open-source tools for AI-assisted development, browser games and generative audio.**
-
-Every project here is small, focused and self-contained. Agents run in disposable microVMs, games and music run in a browser tab, and there's nothing to install that you can't throw away.
+Open-source tools for AI, games, audio, and plenty more.
 
 ## 🤖 Agent tooling
 
