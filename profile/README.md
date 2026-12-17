@@ -16,16 +16,16 @@ Open-source tools for AI, games, audio, and plenty more.
 | Repo | What it does |
 |---|---|
 | [Emberfall](https://github.com/Old-GenS/Emberfall) | Single-page browser RPG / auto-battler. [Play it](https://old-gens.github.io/Emberfall/) |
-| [Emberswarm](https://github.com/Old-GenS/Emberswarm) | Dark gothic bullet heaven set in the world of Emberfall |
-| [pagoda-garden](https://github.com/Old-GenS/pagoda-garden) | Relaxing single-file voxel pagoda garden with day/night, rain, snow and ambient audio |
+| [Emberswarm](https://github.com/Old-GenS/Emberswarm) | Dark gothic bullet heaven [Play it](https://uncleruckus19.itch.io/emberswarm)|
+| [pagoda-garden](https://github.com/Old-GenS/pagoda-garden) | Relaxing pagoda garden and city with live weather [Play it](https://old-gens.github.io/pagoda-garden/) |
 
 ## 🎵 Music
 
 | Repo | What it does |
 |---|---|
 | [toneweft](https://github.com/Old-GenS/toneweft) | A tiny Web Audio music engine |
-| [tabweft](https://github.com/Old-GenS/tabweft) | Open Guitar Pro files in the browser and play them through Toneweft |
-| [Drumeline Radio](https://github.com/Old-GenS/drumelin-radio) | A browser jukebox that plays full songs written as text scores driven by Toneweft |
+| [tabweft](https://github.com/Old-GenS/tabweft) | Open Guitar Pro files in the browser and play them through Toneweft [Play it](https://old-gens.github.io/tabweft/) |
+| [Drumeline Radio](https://github.com/Old-GenS/drumelin-radio) | A browser jukebox that plays full songs written as text scores through Toneweft [Play it](https://radio.ogsapps.cc/) |
 
 ## ✍️ Writing
 
