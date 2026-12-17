@@ -25,6 +25,7 @@ Open-source tools for AI, games, audio, and plenty more.
 |---|---|
 | [toneweft](https://github.com/Old-GenS/toneweft) | A tiny Web Audio music engine |
 | [tabweft](https://github.com/Old-GenS/tabweft) | Open Guitar Pro files in the browser and play them through Toneweft |
+| [Drumeline Radio](https://github.com/Old-GenS/drumelin-radio) | A browser jukebox that plays full songs written as text scores driven by Toneweft |
 
 ## ✍️ Writing
 
